@@ -5,6 +5,7 @@
 <h1 align="center">STUDIO JAN Multi Effect Guitar Pedal</h1>
 
 A multi-effects guitar pedal you control with your foot's *movement* rather than a rocker treadle. A battery-powered gesture controller sits inside a foot pedal on a ball joint (no cables), and streams motion over Bluetooth Low Energy to an effects unit built around a Daisy Seed.
+Designed for the amazing guitarist Jan Satorras from Barcelona, Spain.
 
 > **Status: Work in progress.** Hardware revision 1.0 PCBs have been designed and manufactured (JLCPCB). **No firmware has been written yet.** This repo currently holds the hardware design files and the project plan.
 
