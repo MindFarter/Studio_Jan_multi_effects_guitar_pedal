@@ -59,6 +59,16 @@ The work is split by job, like a band on stage:
 
 The gesture controller also has `-SMD` BOM and pick-and-place variants for SMD-only assembly. Schematics were drawn in EasyEDA.
 
+## Pedal case
+
+![The Studio Jan pedal case](enclosure/images/01-overview.png)
+
+A 3D-printed case with the electronics on the left and the foot pedal on the right, on a metal ball joint. The gesture controller, motion sensor and battery are inside the foot pedal. It is designed around the rev 1.0 boards and **has not been printed or tested yet**.
+
+- [Case README](enclosure/README.md): every part, why it is made that way, printing, wiring and assembly.
+- [Interactive floorplan](enclosure/floorplan.html): download it, open it in a browser and click any part.
+- [Build files](enclosure/build-files/): STL and 3MF print files, a STEP file, the parts list and the template for the rubber sole.
+
 ## Roadmap
 
 - [x] Concept and role split
@@ -71,6 +81,8 @@ The gesture controller also has `-SMD` BOM and pick-and-place variants for SMD-o
 - [ ] Pico ↔ Daisy link
 - [ ] Gesture → effect-parameter mapping and calibration
 - [ ] Pedal enclosure and ball-joint mount
+  - [x] Case and ball-joint mount designed ([enclosure](enclosure/README.md))
+  - [ ] Case printed and tested
 
 ## Repository layout
 
@@ -79,6 +91,8 @@ docs/images/   Board renders
 hardware/
   receiver/    Effects unit: schematic, Gerbers, BOM, pick & place
   transmitter/ Gesture controller: schematic, Gerbers, BOM, pick & place
+enclosure/     Pedal case: README, interactive floorplan, pictures
+  build-files/ Print files, CAD file, BOM, rubber sole template
 firmware/      (not started)
 ```
 

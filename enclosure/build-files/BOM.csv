@@ -1,0 +1,38 @@
+no,part,made_or_bought,qty,size_or_model,used_for,size_is
+27,Electronics box,Printed,1,"01-electronics-box.stl, PETG, about 146 g",Effects board and panels,Design size
+12,Pedal base,Printed,1,"02-pedal-base.stl, PETG, about 328 g",Ball head and foot push,Design size
+17,Foot control panel,Printed,1,"03-foot-control-panel.stl, PETG, about 41 g","Footswitch, light and volume",Design size
+15,Screen panel,Printed,1,"04-screen-panel.stl, PETG, about 55 g",Touchscreen,Design size
+24,Socket panel,Printed,1,"05-socket-panel.stl, PETG, about 15 g",Closes the back,Design size
+6,"Foot plate shell, front half",Printed,1,"06-foot-plate-front.stl, PETG, about 199 g",Gesture board and ball joint,Design size
+6,"Foot plate shell, heel half",Printed,1,"07-foot-plate-heel.stl, PETG, about 70 g",Battery and motion sensor,Design size
+2,"Tread, front",Printed,1,"08-tread-front.stl, PETG, about 83 g",Flat top of the pedal,Design size
+2,"Tread, heel",Printed,1,"09-tread-heel.stl, PETG, about 81 g",Flat top of the pedal,Design size
+9,"Ball joint collar, half",Printed,2,"10-ball-joint-collar-half-print-2.stl, PETG, about 5 g each",Locks the ball head to the pedal,Depends on the ball head
+16,Screen clip,Printed,4,"11-screen-clip-print-4.stl, PETG, under 1 g each",Holds the screen,Design size
+8,On/off slider,Printed,1,"12-power-slider.stl, PETG, under 1 g",Works the gesture board switch,Design size
+1,Ribbed rubber sheet,Bought,1,"At least 280 x 105 mm, 3 mm thick, cut with rubber-sole-template.svg",Grip,Design size
+21,"Effects unit board rev 1.0, assembled",From this repo,1,185 x 125 mm,"Sound, screen and MIDI",Gerber files; guitar jack height is an estimate
+5,"Gesture controller board rev 1.0, assembled",From this repo,1,81.28 x 63.5 mm,Reads and sends the movement,Gerber files
+10,Heavy-duty tripod swivel ball adapter,Bought,1,"The Pi Hut SKU 103593, https://thepihut.com/products/heavy-duty-tripod-swivel-ball-adapter",Ball joint,"Scaled from the shop photo, measure yours"
+10,Short set screw for the ball head,Bought,1,Same thread as the ball head side knob,Sets the stiffness,Measure the knob thread
+11,"1/4""-20 UNC x 5/8"" hex or cap screw",Bought,1,Head no taller than 5 mm,Holds the ball head to the base,Assumes a standard tripod thread
+11,Steel washer,Bought,1,"25 mm across, 1.5 mm thick, hole for 1/4"" or M6",Under that screw,Design size
+10,"1/4""-20 UNC hex nut",Bought,1,"7/16"" across the flats",Holds the ball head to the pedal,Assumes a standard tripod thread
+14,"3.5 inch capacitive touch IPS screen, ST7796",Bought,1,"Board 98 x 55.5 mm, glass 85 x 55.5 mm",Display and touch,"Common module, check yours"
+4,M5Stack 6-axis IMU unit,Bought,1,About 32 x 24 x 8 mm,Feels the movement,Check the part you buy
+3,Protected single-cell LiPo battery,Bought,1,"3.7 V, 1000 mAh or more, up to 52 x 35 x 10 mm, 2-pin PH plug",Powers the pedal,Check the part you buy
+25,"Snap-in rocker switch, KCD11 type",Bought,1,"15 x 10 mm face, 13.5 x 9 mm hole, 2 pins",Power switch on the back,Seller size
+26,Panel DC socket,Bought,1,"For a 5.5 mm plug, 11.2 mm hole",9 V in,Check the part you buy
+18,B20k pot and knob,Bought,1,"16 mm pot, 7 mm thread",Volume,Common size
+"13, 28",Stick-on rubber foot,Bought,12,"12 mm across, 4 mm high",Eight feet and four stops,Design size
+,M3 x 20 mm cap screw,Bought,14,Head no wider than 6 mm,"Shell to treads, from below",Design size
+,M3 x 12 mm countersunk screw,Bought,8,,Control panel and screen panel,Design size
+,M3 x 10 mm countersunk screw,Bought,2,,Socket panel,Design size
+,M3 x 8 mm countersunk screw,Bought,6,,Ball joint collar,Design size
+,M3 x 8 mm pan head screw,Bought,2,,Effects board,Design size
+,M3 x 6 mm pan head screw,Bought,8,,Gesture board and screen clips,Design size
+,M4 x 12 mm pan head screw,Bought,2,,Joins the two halves of the shell,Design size
+,M4 x 10 mm pan head screw,Bought,4,,Box to pedal base,Design size
+,M3 heat-set insert,Bought,6,"For a 4.2 mm hole, up to 6 mm long",Ball joint collar,Design size
+,M4 heat-set insert,Bought,4,"For a 5.6 mm hole, up to 8 mm long",Box to pedal base,Design size
